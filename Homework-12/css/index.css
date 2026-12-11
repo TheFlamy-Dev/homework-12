@@ -426,3 +426,11 @@ summary::-webkit-details-marker {
     font-size: 14px;
   }
 }
+
+@media (width <= 375px) {
+  .hero h1 {
+    font-size: 40px;
+    letter-spacing: -0.02em;
+  }
+}
+
