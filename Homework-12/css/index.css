@@ -436,5 +436,11 @@ summary::-webkit-details-marker {
   .title-large {
     font-size: 34px;
   }
+
+  .hero-choose {
+    font-size: 14px;
+    padding: 6px;
+    max-width: 110px;
+  }
 }
 
